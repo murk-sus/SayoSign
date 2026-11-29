@@ -422,3 +422,63 @@
 "Works with AltStore, SideStore, Feather and ESign repositories." = "Compatible con repositorios AltStore, SideStore, Feather y ESign.";
 "Your signing identities, at a glance." = "Tus certificados de firma, de un vistazo.";
 "Your sources" = "Tus fuentes";
+
+"Cached result" = "Resultado en caché";
+"Check GitHub Releases for a newer version." = "Consulta las versiones de GitHub para buscar una más reciente.";
+"Check for Updates" = "Buscar actualizaciones";
+"Check for the latest SayoSign release." = "Comprueba la última versión de SayoSign.";
+"Check for the latest version of SayoSign." = "Comprueba la última versión de SayoSign.";
+"Checking for updates…" = "Buscando actualizaciones…";
+"Completing" = "Finalizando";
+"Contacting GitHub Releases" = "Contactando con GitHub Releases";
+"Could not refresh the update information. Showing the last saved result." = "No se pudo actualizar la información. Se muestra el último resultado guardado.";
+"Download IPA" = "Descargar IPA";
+"GitHub returned HTTP %@" = "GitHub devolvió HTTP %@";
+"Installed" = "Instalada";
+"Keep SayoSign open while the signing engine works." = "Mantén SayoSign abierto mientras trabaja el motor de firma.";
+"Last checked" = "Última comprobación";
+"Latest release" = "Última versión";
+"Latest release: %@" = "Última versión: %@";
+"No published releases were found" = "No se encontraron versiones publicadas";
+"No release notes." = "Sin notas de la versión.";
+"Not checked yet" = "Aún no comprobado";
+"Open release page" = "Abrir página de la versión";
+"Preparing IPA" = "Preparando IPA";
+"Processing Application" = "Procesando la aplicación";
+"Progress reported by the signing engine." = "Progreso informado por el motor de firma.";
+"Published" = "Publicada";
+"Release notes" = "Notas de la versión";
+"Retry" = "Reintentar";
+"SayoSign %@ is the latest version." = "SayoSign %@ es la última versión.";
+"Secure on-device signing" = "Firma segura en el dispositivo";
+"Signing Completed Successfully" = "Firma completada correctamente";
+"Signing Failed" = "Error de firma";
+"Source" = "Origen";
+"Starting…" = "Iniciando…";
+"The signed IPA is ready." = "La IPA firmada está lista.";
+"The signing engine is starting." = "El motor de firma está iniciando.";
+"The signing engine stopped before completing." = "El motor de firma se detuvo antes de completar.";
+"Unable to check for updates" = "No se pueden buscar actualizaciones";
+"Update available" = "Actualización disponible";
+"Updates" = "Actualizaciones";
+"Version %@ is available" = "La versión %@ está disponible";
+"You're up to date" = "Estás al día";
+
+"Could not import this IPA. %@" = "No se pudo importar esta IPA. %@";
+
+"days" = "días";
+"Change certificate" = "Cambiar certificado";
+
+"App Groups" = "Grupos de apps";
+"Shared containers authorized by the selected provisioning profile." = "Contenedores compartidos autorizados por el perfil de aprovisionamiento seleccionado.";
+"Authorized by profile" = "Autorizado por el perfil";
+"Not authorized" = "No autorizado";
+"No App Groups in this profile." = "Este perfil no contiene grupos de apps.";
+"Select a certificate to manage App Groups." = "Selecciona un certificado para gestionar grupos de apps.";
+"Apple ID profiles are created during signing. App Groups are validated automatically." = "Los perfiles de Apple ID se crean al firmar. Los grupos de apps se validan automáticamente.";
+"Invalid App Group identifier. Use the form group.com.example.shared." = "Identificador de grupo de apps no válido. Usa el formato group.com.example.shared.";
+"This App Group has already been added." = "Este grupo de apps ya se ha añadido.";
+"This App Group is not authorized by the selected provisioning profile." = "El perfil de aprovisionamiento seleccionado no autoriza este grupo de apps.";
+"Remove unauthorized App Groups before signing." = "Elimina los grupos de apps no autorizados antes de firmar.";
+
+"No App Groups selected." = "No se han seleccionado grupos de apps.";

@@ -152,22 +152,30 @@ final class AppState: ObservableObject {
         downloads.append(task)
         defer { downloads.removeAll { $0.id == task.id } }
         do {
+            let taskID = task.id
             let app: LibraryApp = try await Task.detached(priority: .userInitiated) {
                 try SayoCore.unzip(url, to: dest) { f in
-                    Task { @MainActor in
-                        if let i = AppState.shared.downloads.firstIndex(where: { $0.id == task.id }) {
-                            AppState.shared.downloads[i].progress = f
-                        }
+                    Task { @MainActor [weak self] in
+                        guard let self, let i = self.downloads.firstIndex(where: { $0.id == taskID }) else { return }
+                        self.downloads[i].progress = f
                     }
                 }
                 return try AppState.describe(dir: dest, id: id, source: source)
             }.value
+
+            // Importing the same bundle twice replaces the previous copy instead
+            // of leaving a duplicate row pointing at stale files.
+            if !app.bundleID.isEmpty,
+               let existing = library.first(where: { $0.bundleID == app.bundleID }) {
+                library.removeAll { $0.id == existing.id }
+                try? Paths.fm.removeItem(at: appURL(existing))
+            }
             library.insert(app, at: 0)
             save()
             show(LF("Imported %@", app.name))
         } catch {
             try? Paths.fm.removeItem(at: dest)
-            show(error.localizedDescription)
+            show(LF("Could not import this IPA. %@", error.localizedDescription))
         }
     }
 
@@ -373,6 +381,15 @@ final class AppState: ObservableObject {
         certificates.removeAll { $0.id == c.id }
         if settings.selectedCertificate == c.id { settings.selectedCertificate = certificates.first?.id }
         save()
+    }
+
+    /// App Groups for the UI. Newly imported profiles carry them in the saved
+    /// ProfileDetails; older certificates are migrated by reading the profile file.
+    func authorizedAppGroups(for c: StoredCertificate) -> [String] {
+        if c.profile.appGroups != nil { return c.profile.authorizedAppGroups }
+        guard !c.fromAppleID, let files = certificateFiles(c),
+              let details = SayoCore.profileDetails(files.profile) else { return [] }
+        return details.authorizedAppGroups
     }
 
     func certificateFiles(_ c: StoredCertificate) -> (p12: Data, profile: Data, password: String)? {

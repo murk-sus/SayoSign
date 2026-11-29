@@ -422,3 +422,63 @@
 "Works with AltStore, SideStore, Feather and ESign repositories." = "AltStore、SideStore、Feather、ESignのリポジトリに対応しています。";
 "Your signing identities, at a glance." = "署名用証明書をひと目で確認。";
 "Your sources" = "あなたのソース";
+
+"Cached result" = "キャッシュされた結果";
+"Check GitHub Releases for a newer version." = "GitHub リリースで新しいバージョンを確認します。";
+"Check for Updates" = "アップデートを確認";
+"Check for the latest SayoSign release." = "SayoSign の最新リリースを確認します。";
+"Check for the latest version of SayoSign." = "SayoSign の最新バージョンを確認します。";
+"Checking for updates…" = "アップデートを確認中…";
+"Completing" = "完了処理";
+"Contacting GitHub Releases" = "GitHub リリースに接続中";
+"Could not refresh the update information. Showing the last saved result." = "更新情報を取得できませんでした。最後に保存された結果を表示します。";
+"Download IPA" = "IPA をダウンロード";
+"GitHub returned HTTP %@" = "GitHub が HTTP %@ を返しました";
+"Installed" = "インストール済み";
+"Keep SayoSign open while the signing engine works." = "署名エンジンの処理中は SayoSign を開いたままにしてください。";
+"Last checked" = "最終確認";
+"Latest release" = "最新リリース";
+"Latest release: %@" = "最新リリース: %@";
+"No published releases were found" = "公開されたリリースが見つかりません";
+"No release notes." = "リリースノートはありません。";
+"Not checked yet" = "未確認";
+"Open release page" = "リリースページを開く";
+"Preparing IPA" = "IPA を準備中";
+"Processing Application" = "アプリを処理中";
+"Progress reported by the signing engine." = "署名エンジンが報告した進捗です。";
+"Published" = "公開日";
+"Release notes" = "リリースノート";
+"Retry" = "再試行";
+"SayoSign %@ is the latest version." = "SayoSign %@ は最新バージョンです。";
+"Secure on-device signing" = "デバイス上で安全に署名";
+"Signing Completed Successfully" = "署名が完了しました";
+"Signing Failed" = "署名に失敗しました";
+"Source" = "ソース";
+"Starting…" = "開始中…";
+"The signed IPA is ready." = "署名済み IPA の準備ができました。";
+"The signing engine is starting." = "署名エンジンを起動しています。";
+"The signing engine stopped before completing." = "署名エンジンが完了前に停止しました。";
+"Unable to check for updates" = "アップデートを確認できません";
+"Update available" = "アップデートがあります";
+"Updates" = "アップデート";
+"Version %@ is available" = "バージョン %@ が利用可能です";
+"You're up to date" = "最新の状態です";
+
+"Could not import this IPA. %@" = "この IPA を読み込めませんでした。%@";
+
+"days" = "日";
+"Change certificate" = "証明書を変更";
+
+"App Groups" = "Appグループ";
+"Shared containers authorized by the selected provisioning profile." = "選択したプロビジョニングプロファイルで許可されている共有コンテナ。";
+"Authorized by profile" = "プロファイルで許可済み";
+"Not authorized" = "許可されていません";
+"No App Groups in this profile." = "このプロファイルにはAppグループがありません。";
+"Select a certificate to manage App Groups." = "Appグループを管理するには証明書を選択してください。";
+"Apple ID profiles are created during signing. App Groups are validated automatically." = "Apple IDプロファイルは署名時に作成されます。Appグループは自動的に検証されます。";
+"Invalid App Group identifier. Use the form group.com.example.shared." = "AppグループIDが無効です。group.com.example.shared の形式を使用してください。";
+"This App Group has already been added." = "このAppグループはすでに追加されています。";
+"This App Group is not authorized by the selected provisioning profile." = "このAppグループは選択したプロビジョニングプロファイルで許可されていません。";
+"Remove unauthorized App Groups before signing." = "署名する前に、許可されていないAppグループを削除してください。";
+
+"No App Groups selected." = "Appグループが選択されていません。";

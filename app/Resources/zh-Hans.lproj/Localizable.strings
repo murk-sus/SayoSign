@@ -422,3 +422,63 @@
 "Works with AltStore, SideStore, Feather and ESign repositories." = "支持 AltStore、SideStore、Feather 和 ESign 软件源。";
 "Your signing identities, at a glance." = "一目了然地查看你的签名证书。";
 "Your sources" = "你的软件源";
+
+"Cached result" = "缓存结果";
+"Check GitHub Releases for a newer version." = "前往 GitHub Releases 查看新版本。";
+"Check for Updates" = "检查更新";
+"Check for the latest SayoSign release." = "检查 SayoSign 的最新版本。";
+"Check for the latest version of SayoSign." = "检查 SayoSign 的最新版本。";
+"Checking for updates…" = "正在检查更新…";
+"Completing" = "正在完成";
+"Contacting GitHub Releases" = "正在连接 GitHub Releases";
+"Could not refresh the update information. Showing the last saved result." = "无法刷新更新信息。正在显示上次保存的结果。";
+"Download IPA" = "下载 IPA";
+"GitHub returned HTTP %@" = "GitHub 返回 HTTP %@";
+"Installed" = "已安装";
+"Keep SayoSign open while the signing engine works." = "签名引擎工作时请保持 SayoSign 开启。";
+"Last checked" = "上次检查";
+"Latest release" = "最新版本";
+"Latest release: %@" = "最新版本：%@";
+"No published releases were found" = "未找到已发布的版本";
+"No release notes." = "没有发行说明。";
+"Not checked yet" = "尚未检查";
+"Open release page" = "打开发行页面";
+"Preparing IPA" = "正在准备 IPA";
+"Processing Application" = "正在处理应用";
+"Progress reported by the signing engine." = "由签名引擎报告的进度。";
+"Published" = "发布日期";
+"Release notes" = "发行说明";
+"Retry" = "重试";
+"SayoSign %@ is the latest version." = "SayoSign %@ 是最新版本。";
+"Secure on-device signing" = "安全的设备端签名";
+"Signing Completed Successfully" = "签名成功完成";
+"Signing Failed" = "签名失败";
+"Source" = "来源";
+"Starting…" = "正在启动…";
+"The signed IPA is ready." = "已签名的 IPA 已准备就绪。";
+"The signing engine is starting." = "签名引擎正在启动。";
+"The signing engine stopped before completing." = "签名引擎在完成前停止。";
+"Unable to check for updates" = "无法检查更新";
+"Update available" = "有可用更新";
+"Updates" = "更新";
+"Version %@ is available" = "版本 %@ 可用";
+"You're up to date" = "已是最新版本";
+
+"Could not import this IPA. %@" = "无法导入此 IPA。%@";
+
+"days" = "天";
+"Change certificate" = "更换证书";
+
+"App Groups" = "App 群组";
+"Shared containers authorized by the selected provisioning profile." = "所选描述文件授权的共享容器。";
+"Authorized by profile" = "已由描述文件授权";
+"Not authorized" = "未授权";
+"No App Groups in this profile." = "此描述文件中没有 App 群组。";
+"Select a certificate to manage App Groups." = "选择证书以管理 App 群组。";
+"Apple ID profiles are created during signing. App Groups are validated automatically." = "Apple ID 描述文件在签名时创建。App 群组会自动验证。";
+"Invalid App Group identifier. Use the form group.com.example.shared." = "App 群组标识符无效。请使用 group.com.example.shared 格式。";
+"This App Group has already been added." = "此 App 群组已添加。";
+"This App Group is not authorized by the selected provisioning profile." = "所选描述文件未授权此 App 群组。";
+"Remove unauthorized App Groups before signing." = "签名前请移除未授权的 App 群组。";
+
+"No App Groups selected." = "未选择 App 群组。";
